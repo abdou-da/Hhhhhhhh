@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حاسبة السعرات الحرارية | كمال الأجسام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- صورة القاعة -->
+    <header class="header">
+        <h1> body building  💪</h1>
+
+        <div class="social">
+        
+            
+            <a href="https://www.facebook.com/profile.php?id=61568739771287" class="facebook">Facebook</a>
+            
+            <a href="https://www.instagram.com/creation_sites_webs?igsh=MXB4dHdjOWtlN2VwdA==" class="instagram">Instagram</a>
+            
+            <a href="#" class="whatsapp">WhatsApp</a>
+            
+             <a href="https://vt.tiktok.com/ZS5h2NNYL/" class="titok">tiktok</a>
+           
+        </div>
+    </header>
+
+    <!-- محتوى الموقع -->
+    <main class="container">
+        <h2>حاسبة السعرات الحرارية</h2>
+
+        <input type="number" id="weight" placeholder="الوزن (كغ)">
+        <input type="number" id="height" placeholder="الطول (سم)">
+        <input type="number" id="age" placeholder="العمر (سنة)">
+
+        <select id="activity">
+            <option value="1.2">نشاط ضعيف</option>
+            <option value="1.55">نشاط متوسط</option>
+            <option value="1.75">نشاط عالي (كمال الأجسام)</option>
+        </select>
+
+        <button onclick="calculateCalories()">احسب السعرات</button>
+
+        <div id="result"></div>
+    </main>
+
+    <script src="script.js"></script>
+    
+    
+   <div>
+      جميع الحقوق محفوظة للناشر 2026 
+   </div>
+</body>
+</html>

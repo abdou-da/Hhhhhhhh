@@ -1,0 +1,81 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+/* الهيدر */
+.header {
+    background-image: url("https://images.unsplash.com/photo-1599058917212-d750089bc07e");
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header h1 {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 15px;
+    margin: 0;
+}
+
+/* أزرار التواصل */
+.social {
+    margin-top: 15px;
+}
+
+.social a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 300px;
+    display: inline-block;
+}
+
+.facebook { background-color: #1877f2; }
+.instagram { background-color: #e1306c; }
+.whatsapp {
+    background: lawngreen;
+}
+
+
+/* الحاسبة */
+.container {
+    background: white;
+    width: 90%;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+input, select, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+#result {
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+}
